@@ -1,4 +1,7 @@
 ```
+mkdir dbg
+cd dbg
+
 cmake \
 -DLLDB_TEST_COMPILER=clang \
 -DCMAKE_BUILD_TYPE=Debug \
