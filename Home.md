@@ -13,4 +13,6 @@ cmake \
 -G Ninja \
 -DLLVM_ENABLE_PROJECTS='clang;lldb' \
 ../llvm
+
+ninja -j 4 lldb lldb-server
 ```
