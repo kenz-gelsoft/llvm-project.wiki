@@ -1,6 +1,6 @@
 Install prerequisite
 ```
-pkgman install cmake llvm17_clang
+pkgman install cmake llvm17_clang ninja
 ```
 
 Debug build
