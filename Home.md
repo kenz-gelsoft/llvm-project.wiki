@@ -1,3 +1,9 @@
+Install prerequisite
+```
+pkgman install cmake 
+```
+
+Debug build
 ```
 mkdir dbg
 cd dbg
