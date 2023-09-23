@@ -1,6 +1,6 @@
 Install prerequisite
 ```
-pkgman install cmake llvm17_clang ninja
+pkgman install cmake llvm17_clang ninja python3.11
 ```
 
 Debug build
