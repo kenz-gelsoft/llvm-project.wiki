@@ -1,6 +1,6 @@
 Install prerequisite
 ```
-pkgman install cmake 
+pkgman install cmake llvm17_clang
 ```
 
 Debug build
